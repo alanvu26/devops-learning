@@ -1,4 +1,3 @@
-
 name: My First Pipeline
 
 on:
@@ -10,11 +9,17 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Say hello
         run: echo "Hello! My first pipeline is working."
 
       - name: Check operating system
         run: uname -a
+
+      - name: List repository files
+        run: ls -la
 
       - name: Finish
         run: echo "All checks completed!"
