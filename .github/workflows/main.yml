@@ -17,7 +17,7 @@ jobs:
 
       - name: Check operating system
         run: uname -a
-       -name: List repository files
+       - name: List repository files
         run: ls -la
 
       - name: Finish
